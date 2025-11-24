@@ -43,6 +43,7 @@ Stacks & Queues: LIFO and FIFO operations
 Linked Lists: singly linked lists with insert, delete, traverse
 Optional: rooted trees
 Analyze performance and practical applications.
+
 2.2 Folder Structure
 Part2/
 ├── arrays.py                     # Array and Matrix implementation
@@ -50,9 +51,11 @@ Part2/
 ├── linked_list.py                # Singly Linked List implementation
 ├── main.py                        # Demo script for all structures
 └── report.pdf                     # Analysis and practical discussion
+
 2.3 How to Run
 # Run the demonstration for all Part 2 data structures
 python Part2/main.py
+
 Prints example operations and verifies correctness.
 Demonstrates basic operations: insertion, deletion, traversal, push/pop, enqueue/dequeue.
 2.4 Observations & Analysis
